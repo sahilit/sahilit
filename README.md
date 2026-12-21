@@ -62,6 +62,8 @@ Senior Frontend Engineer with 9+ years of experience in Fintech, Web3, AI workfl
 - Email: sahilit27996@gmail.com
 - Portfolio: https://sahilsingh.dev
 
+<p align="center"> <img src="https://komarev.com/ghpvc/?username=sahilit" alt="sahilit" /> </p>
+
 <!--
 **sahilit/sahilit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
