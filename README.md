@@ -2,8 +2,7 @@
 
 ### Senior Frontend Engineer | Fintech | Web3 | AI Workflows
 
-Frontend engineer with 9+ years of experience building
-fintech, Web3 wallets, and scalable web and mobile applications.
+Senior Frontend Engineer with 9+ years of experience in Fintech, Web3, AI workflows, and scalable web and mobile applications.
 
 📍 Mumbai, India | 🌍 Open to Remote Opportunities
 
