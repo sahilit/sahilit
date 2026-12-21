@@ -55,9 +55,6 @@ Senior Frontend Engineer with 9+ years of experience in Fintech, Web3, AI workfl
 - Web3 Applications
 - Design Systems
 
-## 📌 Featured Projects
-
-<!-- Add your public repositories here -->
 
 ## 🤝 Connect
 
