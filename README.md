@@ -60,7 +60,7 @@ Senior Frontend Engineer with 9+ years of experience in Fintech, Web3, AI workfl
 
 - LinkedIn: https://linkedin.com/in/sahilsingh27
 - Email: sahilit27995@gmail.com
-- Portfolio: sahilsingh.dev
+- Portfolio: https://sahilsingh.dev
 
 <!--
 **sahilit/sahilit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
