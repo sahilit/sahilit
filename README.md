@@ -11,9 +11,8 @@ Senior Frontend Engineer with 9+ years of experience in Fintech, Web3, AI workfl
 - Frontend engineer with 9+ years of experience.
 - Experienced in fintech, Web3, and blockchain wallets.
 - Skilled in building scalable web and mobile applications.
-- Passionate about frontend architecture and performance.
 - Experienced in building AI workflows, reusable skills, and agents to improve engineering productivity.
-- Focused on developer experience, code quality, and automation.
+- Passionate about frontend architecture and performance.
 
 ## 💼 Experience
 
@@ -26,11 +25,11 @@ Senior Frontend Engineer with 9+ years of experience in Fintech, Web3, AI workfl
 
 ### Leap Wallet — Frontend Consultant
 - Built and enhanced multi-chain Web3 wallet features in the fintech ecosystem.
+- Created AI workflows for feature development, testing, and debugging.
+- Developed reusable AI skills and agents to automate repetitive engineering tasks.
 - Redesigned Send, Swap, and Stake experiences.
 - Implemented aggregated wallet views across multiple blockchain networks.
 - Integrated WalletConnect, social login, and NFT APIs.
-- Created AI workflows for feature development, testing, and debugging.
-- Developed reusable AI skills and agents to automate repetitive engineering tasks.
 - Improved mobile release workflows using CodePush.
 - Enhanced application performance and monitoring with Sentry.
 
@@ -40,35 +39,12 @@ Senior Frontend Engineer with 9+ years of experience in Fintech, Web3, AI workfl
 
 ## 🛠️ Tech Stack
 
-**Frontend**
-- React.js
-- Next.js
-- React Native
-- TypeScript
-- JavaScript
-
-**State & Data**
-- Redux Toolkit
-- Zustand
-- GraphQL
-- Apollo Client
-- TanStack Query
-
-**Styling**
-- Tailwind CSS
-- CSS
-
-**Testing & Tools**
-- Jest
-- Cypress
-- Sentry
-- Git
-- CodePush
-
-**Web3**
-- WalletConnect
-- EVM
-- Blockchain Wallets
+- **Frontend:** React, Next.js, React Native, TypeScript, JavaScript
+- **State & APIs:** Redux Toolkit, Zustand, GraphQL, Apollo, React Query
+- **Styling:** Tailwind CSS
+- **Testing & Tools:** Jest, Cypress, Sentry, CodePush
+- **Web3:** WalletConnect, EVM, Sui, Aptos
+- **AI:** AI Agents, Skills, Workflows, Automation
 
 ## 🔥 Engineering Interests
 
@@ -85,9 +61,9 @@ Senior Frontend Engineer with 9+ years of experience in Fintech, Web3, AI workfl
 
 ## 🤝 Connect
 
-- LinkedIn: https://linkedin.com/in/YOUR_USERNAME
-- Email: YOUR_EMAIL
-- Portfolio: YOUR_PORTFOLIO_URL
+- LinkedIn: https://linkedin.com/in/sahilsingh27
+- Email: sahilit27995@gmail.com
+- Portfolio: sahilsingh.dev
 
 <!--
 **sahilit/sahilit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
