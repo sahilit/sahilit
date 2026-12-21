@@ -59,7 +59,7 @@ Senior Frontend Engineer with 9+ years of experience in Fintech, Web3, AI workfl
 ## 🤝 Connect
 
 - LinkedIn: https://linkedin.com/in/sahilsingh27
-- Email: sahilit27995@gmail.com
+- Email: sahilit27996@gmail.com
 - Portfolio: https://sahilsingh.dev
 
 <!--
